@@ -42,4 +42,4 @@ Presentacion realizada con reveal.js https://github.com/hakimel/reveal.js/
 
 
 
-Granada, enero 2025
+Granada, diciembre 2026
